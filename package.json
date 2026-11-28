@@ -1,0 +1,54 @@
+{
+  "name": "paseo-link-hub",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Unified right-click menu and click preferences for chat links, local files, HTML previews, and images in Paseo.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JJsAIhub/paseo-link-hub.git"
+  },
+  "type": "module",
+  "files": [
+    "paseo-plugin.json",
+    "index.client.tsx",
+    "index.server.ts",
+    "client/",
+    "server/",
+    "shared/",
+    "assets/",
+    "README.md",
+    "OVERVIEW.md",
+    "OVERVIEW.*.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "LICENSE.link-pilot",
+    "LICENSE.open-with"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.test.json --noEmit",
+    "test": "node --import tsx --test tests/*.test.tsx",
+    "probe": "node --import tsx scripts/probe.ts",
+    "lint": "oxlint client server shared scripts tests index.client.tsx index.server.ts",
+    "format": "oxfmt client server shared scripts tests index.client.tsx index.server.ts"
+  },
+  "devDependencies": {
+    "@getpaseo/plugin": "0.15.2",
+    "@getpaseo/client": "0.15.2",
+    "@getpaseo/protocol": "0.15.2",
+    "@tanstack/react-query": "5.90.21",
+    "@types/node": "20.19.37",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@types/jsdom": "20.0.1",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "react-native": "0.86.3",
+    "zod": "4.4.3",
+    "typescript": "5.9.3",
+    "tsx": "4.21.0",
+    "jsdom": "20.0.3",
+    "oxfmt": "0.46.0",
+    "oxlint": "1.61.0"
+  }
+}

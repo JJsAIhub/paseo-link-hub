@@ -1,0 +1,19 @@
+{
+  "id": "link-hub",
+  "name": "Link Hub",
+  "description": "Unified right-click menu and click preferences for chat links, local files, HTML previews, and images.",
+  "icon": "assets/icon.png",
+  "media": [
+    "assets/menu.png",
+    "assets/settings.png"
+  ],
+  "translations": {
+    "zh-CN": {
+      "name": "链接与打开方式",
+      "description": "统一的聊天链接、本地文件、HTML 预览与图片右键菜单和点击偏好设置。"
+    }
+  },
+  "requirements": {
+    "paseo": ">=0.15.2"
+  }
+}
